@@ -1,0 +1,5 @@
+{
+  "name": "School Portal UI",
+  "description": "A responsive web application that replicates the official portal of SMP Muhammadiyah Al Mujahidin, providing a grid of links to various school systems with a modern, glassmorphism-inspired design.",
+  "requestFramePermissions": []
+}
